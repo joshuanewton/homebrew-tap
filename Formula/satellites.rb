@@ -1,6 +1,6 @@
 # Satellites: https://github.com/joshuanewton/satellites
 class Satellites < Formula
-  desc "Run many iOS simulators and Xcode builds at once without running out of memory"
+  desc "Keep a Mac responsive while many Xcode builds and iOS simulators run"
   homepage "https://github.com/joshuanewton/satellites"
   url "https://github.com/joshuanewton/satellites/releases/download/v0.1.0/satellites-0.1.0.tar.gz"
   sha256 "ba50a2245ab570a6c48fee8d3e4bea4c687090f2e4135fdbb5ac9574e16edcf3"
