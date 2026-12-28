@@ -2,8 +2,8 @@
 class Satellites < Formula
   desc "Keep a Mac responsive while many Xcode builds and iOS simulators run"
   homepage "https://github.com/joshuanewton/satellites"
-  url "https://github.com/joshuanewton/satellites/releases/download/v0.3.0/satellites-0.3.0.tar.gz"
-  sha256 "9c2285e3c3e4d71d6cedf2007e0f0b0115e04dbe001e437fc7526a8f7538bad2"
+  url "https://github.com/joshuanewton/satellites/releases/download/v0.4.0/satellites-0.4.0.tar.gz"
+  sha256 "7fc49773cbb70c485d62042063d3aa96aae51430dc9d61eb63ccab607f64f732"
   license "MIT"
 
   depends_on :macos
